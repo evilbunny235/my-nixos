@@ -12,9 +12,10 @@ hl.monitor({
 	position = "0x0",
 	scale = 1,
 	vrr = 1,
+	sdrbrightness = 0.7,
+	sdrsaturation = 1.2,
+	sdr_max_luminance = 329,
 	bitdepth = 8,
-	sdrbrightness = 1.1,
-	sdrsaturation = 1.2
 })
 
 hl.monitor({
