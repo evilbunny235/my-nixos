@@ -7,6 +7,7 @@
   ];
 
   hardware.xone.enable = true;
+  hardware.steam-hardware.enable = true;
   networking.hostName = "evilpc";
 
   environment = {
@@ -52,6 +53,8 @@
     steam = {
       enable = true;
       extraCompatPackages = [ pkgs.proton-ge-bin ];
+      remotePlay.openFirewall = true;
+      localNetworkGameTransfers.openFirewall = true;
     };
 
     gamemode.enable = true;
