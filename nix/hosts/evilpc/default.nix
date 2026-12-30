@@ -6,8 +6,16 @@
     ../hyprland-scripts.nix
   ];
 
-  hardware.xone.enable = true;
-  hardware.steam-hardware.enable = true;
+  hardware = {
+    xone.enable = true;
+    steam-hardware.enable = true;
+    wirelessRegulatoryDatabase = true;
+  };
+
+  boot.extraModprobeConfig = ''
+    options cfg80211 ieee80211_regdom="NL"
+  '';
+
   networking.hostName = "evilpc";
 
   environment = {
