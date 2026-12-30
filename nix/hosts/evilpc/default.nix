@@ -14,6 +14,8 @@
 
   boot.extraModprobeConfig = ''
     options cfg80211 ieee80211_regdom="NL"
+    options iwlwifi power_save=0
+    options iwlmvm power_scheme=1
   '';
 
   networking.hostName = "evilpc";
@@ -104,6 +106,7 @@
 
   # networking.firewall.allowedTCPPorts = [ 8211 ];
   # networking.firewall.allowedUDPPorts = [ 8211 ];
+  networking.networkmanager.wifi.powersave = false;
 
   system.stateVersion = "23.05";
 }
