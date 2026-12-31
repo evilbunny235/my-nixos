@@ -226,7 +226,7 @@
       clean.extraArgs = "--keep-since 7d";
     };
 
-    dms-shell = {
+    dux-shell = {
       enable = true;
       systemd = {
         enable = false;
